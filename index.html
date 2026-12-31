@@ -4,38 +4,76 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#101728">
 <title>YOUR WORLD - Battle Royale</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div id="loading">YOUR WORLD<br><small>Loading battlefield...</small></div>
+<!-- LOBBY -->
+<div id="lobby">
+  <h1>YOUR WORLD</h1>
+  <p>BATTLE ROYALE</p>
 
+  <div class="lobby-character">🪖</div>
+
+  <h2>READY TO FIGHT?</h2>
+
+  <button id="startGame">START MATCH</button>
+
+  <div class="lobby-options">
+    <button id="characterBtn">CHARACTER</button>
+    <button id="weaponBtn">WEAPONS</button>
+  </div>
+
+  <div id="selection"></div>
+</div>
+
+<!-- LOADING -->
+<div id="loading">
+  YOUR WORLD
+  <br>
+  <small>Loading battlefield...</small>
+</div>
+
+<!-- GAME HUD -->
 <div id="hud">
   <div class="logo">YOUR WORLD</div>
   <div class="status">BATTLE ROYALE</div>
-  <div class="players">PLAYERS: <span id="players">1</span></div>
+  <div class="players">
+    PLAYERS: <span id="players">1</span>
+  </div>
+
   <div class="health">
     <span>HEALTH</span>
-    <div class="healthbar"><div id="healthFill"></div></div>
+    <div class="healthbar">
+      <div id="healthFill"></div>
+    </div>
   </div>
 </div>
 
+<!-- CONTROLS -->
 <div id="controls">
-  <div id="joystick"><div id="stick"></div></div>
+  <div id="joystick">
+    <div id="stick"></div>
+  </div>
+
   <button id="jump">JUMP</button>
   <button id="fire">FIRE</button>
 </div>
 
 <div id="crosshair">+</div>
 
+<!-- THREE JS -->
 <script type="importmap">
 {
- "imports": {
-  "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"
- }
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"
+  }
 }
 </script>
+
 <script type="module" src="game.js"></script>
+
 </body>
 </html>
