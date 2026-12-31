@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>YOUR WORLD - Battle Royale</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loading">YOUR WORLD<br><small>Loading battlefield...</small></div>
+
+<div id="hud">
+  <div class="logo">YOUR WORLD</div>
+  <div class="status">BATTLE ROYALE</div>
+  <div class="players">PLAYERS: <span id="players">1</span></div>
+  <div class="health">
+    <span>HEALTH</span>
+    <div class="healthbar"><div id="healthFill"></div></div>
+  </div>
+</div>
+
+<div id="controls">
+  <div id="joystick"><div id="stick"></div></div>
+  <button id="jump">JUMP</button>
+  <button id="fire">FIRE</button>
+</div>
+
+<div id="crosshair">+</div>
+
+<script type="importmap">
+{
+ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"
+ }
+}
+</script>
+<script type="module" src="game.js"></script>
+</body>
+</html>
