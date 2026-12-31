@@ -1,0 +1,133 @@
+
+* {
+  box-sizing: border-box;
+  touch-action: none;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #101820;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+canvas {
+  display: block;
+}
+
+#hud {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  right: 15px;
+  pointer-events: none;
+}
+
+.logo {
+  color: #f4c542;
+  font-size: 25px;
+  font-weight: 900;
+  text-shadow: 2px 2px 5px black;
+}
+
+.status, .players {
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.health {
+  margin-top: 12px;
+  width: 145px;
+  font-size: 11px;
+}
+
+.healthbar {
+  height: 9px;
+  background: #444;
+  margin-top: 5px;
+  border: 1px solid white;
+}
+
+#healthFill {
+  width: 100%;
+  height: 100%;
+  background: #28df68;
+}
+
+#controls {
+  position: absolute;
+  bottom: 25px;
+  left: 20px;
+  right: 20px;
+  height: 125px;
+}
+
+#joystick {
+  width: 110px;
+  height: 110px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  border-radius: 50%;
+  background: #ffffff35;
+  border: 2px solid #ffffff70;
+}
+
+#stick {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  left: 29px;
+  top: 29px;
+  border-radius: 50%;
+  background: #f4c542;
+}
+
+#jump, #fire {
+  position: absolute;
+  right: 0;
+  bottom: 5px;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  border: 2px solid white;
+  color: white;
+  font-weight: bold;
+  background: #2775bb;
+}
+
+#fire {
+  right: 80px;
+  bottom: 48px;
+  background: #d93636;
+}
+
+#crosshair {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 25px;
+  pointer-events: none;
+}
+
+#loading {
+  position: absolute;
+  z-index: 10;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  background: #101820;
+  color: #f4c542;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+#loading small {
+  font-size: 13px;
+  color: white;
+  margin-top: 10px;
+}
