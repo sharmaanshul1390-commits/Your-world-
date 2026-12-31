@@ -404,3 +404,23 @@ window.addEventListener('resize', () => {
   camera.updateProjectionMatrix();
   renderer.setSize(innerWidth, innerHeight);
 });
+
+const lobby = document.getElementById('lobby');
+
+document.getElementById('startGame').onclick = () => {
+  lobby.style.display = 'none';
+
+  document.getElementById('hud').style.display = 'block';
+  document.getElementById('controls').style.display = 'block';
+  document.getElementById('crosshair').style.display = 'block';
+};
+
+document.getElementById('characterBtn').onclick = () => {
+  document.getElementById('selection').innerText =
+    'CHARACTER: SOLDIER';
+};
+
+document.getElementById('weaponBtn').onclick = () => {
+  document.getElementById('selection').innerText =
+    'WEAPON: ASSAULT RIFLE';
+};
